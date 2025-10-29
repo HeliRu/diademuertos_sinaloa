@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Leyendas - Día de Muertos Sinaloa</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&family=Cinzel+Decorative:wght@700&display=swap"rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        .fade-up {
+            animation: fadeUp 1s ease forwards;
+            opacity: 0;
+        }
+
+        @keyframes fadeUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .card-legend {
+            background: #fff;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+            transition: transform 0.3s;
+        }
+
+        .card-legend:hover {
+            transform: scale(1.05);
+        }
+
+        .card-legend img,
+        .card-legend video,
+        .card-legend iframe {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .carousel-control-prev-icon,
+        .carousel-control-next-icon {
+            background-color: #000;
+            border-radius: 50%;
+        }
+    </style>
+</head>
+
+<body style="background-color:#E0CD95;">
+
+    <nav class="navbar navbar-expand-lg navbar-dark shadow-sm fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">Día de Muertos Sinaloa</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="tradiciones.html">Tradiciones</a></li>
+                    <li class="nav-item"><a class="nav-link" href="ofrendas.html">Ofrendas</a></li>
+                    <li class="nav-item"><a class="nav-link" href="cronograma.html">Cronograma</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="leyendas.html">Leyendas</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="container-section text-center" style="margin-top:120px">
+        <h2 class="kicker fade-up" style="font-family: 'Cinzel Decorative', serif; font-size:2rem; color:#4B2E83;">
+            Leyendas y Mitos</h2>
+        <h1 class="fade-up"
+            style="font-family: 'Poppins', sans-serif; font-size:2.5rem; font-weight:700; color:#2E2E2E;">Historias de
+            Sinaloa y alrededores</h1>
+        <p class="text-muted fade-up"
+            style="font-family: 'Poppins', sans-serif; font-size:1.1rem; max-width:700px; margin:auto;">
+            Descubre las historias más fascinantes de nuestra región, con relatos tradicionales, imágenes y videos que
+            te harán viajar al pasado.
+        </p>
+
+        <div id="leyendasCarousel" class="carousel slide fade-up" data-bs-ride="carousel" style="margin-top:30px">
+            <div class="carousel-inner">
+
+                <div class="carousel-item active">
+                    <div class="row justify-content-center">
+                        <div class="col-md-4">
+                            <div class="card-legend">
+                                <div class="ratio ratio-16x9">
+                                    <iframe src="https://www.youtube.com/embed/VIDEO_ID_LECHUZA" title="La Lechuza"
+                                        allowfullscreen></iframe>
+                                </div>
+                                <div class="p-3 text-center">
+                                    <h5
+                                        style="font-family: 'Cinzel Decorative', serif; font-size:1.3rem; color:#4B2E83;">
+                                        La Lechuza</h5>
+                                    <p class="text-muted" style="font-family: 'Poppins', sans-serif; font-size:1rem;">
+                                        Leyenda sobre aves que avisan tragedias y secretos de la noche en pueblos
+                                        sinaloenses.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="card-legend">
+                                <div class="ratio ratio-16x9">
+                                    <iframe src="https://www.youtube.com/embed/VIDEO_ID_PEZ_CUCHILLO"
+                                        title="El Pez Cuchillo" allowfullscreen></iframe>
+                                </div>
+                                <div class="p-3 text-center">
+                                    <h5
+                                        style="font-family: 'Cinzel Decorative', serif; font-size:1.3rem; color:#4B2E83;">
+                                        El Pez Cuchillo</h5>
+                                    <p class="text-muted" style="font-family: 'Poppins', sans-serif; font-size:1rem;">
+                                        Mito sobre un pez peligroso de los ríos y lagunas, que guarda secretos de los
+                                        pescadores.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="carousel-item">
+                    <div class="row justify-content-center">
+                        <div class="col-md-4">
+                            <div class="card-legend">
+                                <div class="ratio ratio-16x9">
+                                    <iframe src="https://www.youtube.com/embed/VIDEO_ID_SIGUANABA" title="La Siguanaba"
+                                        allowfullscreen></iframe>
+                                </div>
+                                <div class="p-3 text-center">
+                                    <h5
+                                        style="font-family: 'Cinzel Decorative', serif; font-size:1.3rem; color:#4B2E83;">
+                                        La Siguanaba</h5>
+                                    <p class="text-muted" style="font-family: 'Poppins', sans-serif; font-size:1rem;">
+                                        Espíritu femenino que aparece a los caminantes nocturnos y los confunde según la
+                                        tradición popular.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-4">
+                            <div class="card-legend">
+                                <div class="ratio ratio-16x9">
+                                    <iframe src="https://www.youtube.com/embed/VIDEO_ID_NAHUAL" title="El Nahual"
+                                        allowfullscreen></iframe>
+                                </div>
+                                <div class="p-3 text-center">
+                                    <h5
+                                        style="font-family: 'Cinzel Decorative', serif; font-size:1.3rem; color:#4B2E83;">
+                                        El Nahual</h5>
+                                    <p class="text-muted" style="font-family: 'Poppins', sans-serif; font-size:1rem;">
+                                        Creencia de personas con el don de transformarse en animales, protector o
+                                        enemigo según su destino.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+
+            <button class="carousel-control-prev" type="button" data-bs-target="#leyendasCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+                <span class="visually-hidden">Anterior</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#leyendasCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+                <span class="visually-hidden">Siguiente</span>
+            </button>
+        </div>
+    </section>
+
+    <footer class="text-center py-4 text-white">
+        <p>© 2025 Día de Muertos Sinaloa — Helin Ruiz</p>
+        <div class="social-icons mt-2">
+            <a href="https://www.facebook.com/GobSinaloa/" target="_blank"><i class="bi bi-facebook"></i></a>
+            <a href="https://twitter.com/GobSinaloa" target="_blank"><i class="bi bi-twitter"></i></a>
+            <a href="https://www.instagram.com/gobsinaloa/" target="_blank"><i class="bi bi-instagram"></i></a>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
